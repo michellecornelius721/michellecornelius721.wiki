@@ -48,7 +48,7 @@ Každé z těchto kasin má své specifické podmínky pro získání bonusu, al
 
 Proces registrace je obvykle velmi jednoduchý. Stačí, když si vytvoříte účet na webových stránkách kasina, vyplníte potřebné údaje a ověříte svůj účet. Po dokončení registrace budete mít nárok na bonus za registraci. V některých případech je nutné provést určitou formu ověření (například ověření e-mailu nebo telefonního čísla), aby byl bonus aktivován. Jakmile je vše hotovo, můžete začít využívat svůj bonus a objevovat svět online hazardu.
 
-## Závěr: Využijte peníze zdarma za registraci ještě dnes!
+## Využijte peníze zdarma za registraci ještě dnes!
 
 Nečekejte a využijte jedinečné příležitosti získat peníze zdarma za registraci do online casin. Tento typ bonusu je skvělým způsobem, jak si vyzkoušet online hazardní hry bez jakéhokoli rizika a s možností získat skutečné výhry. Pro aktuální přehled nejlepších nabídek a bonusů navštivte stránku online-casinocz.com a začněte hrát ještě dnes!
 
